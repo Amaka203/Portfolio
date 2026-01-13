@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chiamaka Victoria - Full-Stack Web Developer | Laravel • PHP • Modern Web"
+    />
+    <title>Chiamaka Victoria — Full-Stack Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --bg: #09090f;
+        --surface: rgba(20, 15, 35, 0.38);
+        --glass-border: rgba(147, 51, 234, 0.16);
+        --accent: #c084fc;
+        --accent-dark: #7c3aed;
+        --accent-glow: rgba(124, 58, 237, 0.25);
+        --text: #f3e8ff;
+        --text-muted: #d1b9e8;
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        background-image: radial-gradient(
+            circle at 20% 40%,
+            rgba(124, 58, 237, 0.07) 0%,
+            transparent 30%
+          ),
+          radial-gradient(
+            circle at 80% 70%,
+            rgba(192, 132, 252, 0.05) 0%,
+            transparent 40%
+          );
+        background-attachment: fixed;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Space Grotesk", sans-serif;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .gradient-text {
+        background: linear-gradient(90deg, #c084fc 20%, #a78bfa 80%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+
+      .glass {
+        background: var(--surface);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        border: 1px solid var(--glass-border);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+      }
+
+      .card-hover {
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+      }
+
+      .card-hover:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 25px 50px var(--accent-glow);
+        border-color: rgba(192, 132, 252, 0.4);
+      }
+
+      .section-title::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: linear-gradient(90deg, var(--accent), var(--accent-dark));
+        margin: 1.25rem auto 0;
+        border-radius: 2px;
+      }
+
+      .mono {
+        font-family: "Fira Code", monospace;
+      }
+
+      ::selection {
+        background: #7c3aed88;
+        color: white;
+      }
+
+      /* Mobile menu */
+      #mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+      }
+
+      #mobile-menu.open {
+        max-height: 600px;
+      }
+    </style>
+  </head>
+  <body class="antialiased">
+    <!-- Hero -->
+    <section id="home" class="min-h-screen flex items-center pt-32 pb-24 px-6">
+      <div class="max-w-6xl mx-auto text-center space-y-12">
+        <p
+          class="mono text-purple-400/60 text-sm md:text-base tracking-widest uppercase"
+        >
+          Hello
+        </p>
+        <h1
+          class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold leading-tight"
+        >
+          Chiamaka<br /><span class="gradient-text">Victoria</span>
+        </h1>
+        <p
+          class="text-xl md:text-2xl text-[var(--text-muted)] max-w-3xl mx-auto"
+        >
+          Full-Stack Developer crafting clean, scalable & delightful web
+          experiences
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-6 justify-center pt-8">
+          <a
+            href="#projects"
+            class="px-10 py-5 bg-gradient-to-r from-purple-600 to-purple-500 rounded-full font-medium hover:brightness-110 hover:scale-105 transition-all duration-300 shadow-xl shadow-purple-900/40"
+          >
+            Explore Projects
+          </a>
+          <a
+            href="#contact"
+            class="px-10 py-5 glass rounded-full font-medium hover:bg-white/5 border border-purple-400/30 transition-all duration-300"
+          >
+            Get in Touch →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-32 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2
+          class="text-6xl md:text-7xl font-bold text-center section-title mb-20"
+        >
+          About Me
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div class="glass rounded-3xl p-12 card-hover">
+            <div
+              class="w-40 h-40 mx-auto mb-10 rounded-2xl bg-gradient-to-br from-purple-700/30 to-purple-500/20 flex items-center justify-center"
+            >
+              <i class="fas fa-code text-7xl text-purple-300/60"></i>
+            </div>
+            <p class="text-lg leading-relaxed text-[var(--text-muted)] mb-8">
+              Passionate full-stack developer focused on building complete,
+              performant, and maintainable web applications.
+            </p>
+            <p class="text-lg leading-relaxed text-[var(--text-muted)]">
+              Laravel + modern PHP • Tailwind • Clean architecture • User
+              experience • Continuous learning
+            </p>
+          </div>
+
+          <div class="space-y-8">
+            <div class="glass p-10 rounded-2xl card-hover">
+              <h3 class="text-2xl font-semibold mb-4 gradient-text">
+                Core Strengths
+              </h3>
+              <p class="text-[var(--text-muted)]">
+                Problem solving • Clean code • Performance optimization •
+                Accessibility
+              </p>
+            </div>
+
+            <div class="glass p-10 rounded-2xl card-hover">
+              <h3 class="text-2xl font-semibold mb-4 gradient-text">
+                Currently Exploring
+              </h3>
+              <div class="flex flex-wrap gap-3 mt-5">
+                <span
+                  class="px-4 py-2 bg-purple-950/40 rounded-full text-sm border border-purple-500/20"
+                  >Advanced Laravel</span
+                >
+                <span
+                  class="px-4 py-2 bg-purple-950/40 rounded-full text-sm border border-purple-500/20"
+                  >React</span
+                >
+                <span
+                  class="px-4 py-2 bg-purple-950/40 rounded-full text-sm border border-purple-500/20"
+                  >Testing</span
+                >
+                <span
+                  class="px-4 py-2 bg-purple-950/40 rounded-full text-sm border border-purple-500/20"
+                  >Docker</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-32 px-6 bg-black/15">
+      <div class="max-w-7xl mx-auto">
+        <h2
+          class="text-6xl md:text-7xl font-bold text-center section-title mb-20"
+        >
+          Selected Work
+        </h2>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- 1. EventHub -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-calendar-alt text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">EventHub</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Comprehensive event management platform with booking,
+                notifications & admin dashboard
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Laravel</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >PHP</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >MySQL</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Cardiocare -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-heartbeat text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">Cardiocare</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Cardiology hospital management system • Patient records •
+                Appointments • RBAC
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Laravel</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Tailwind</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >PHP</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. RouteMaster -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-map-marked-alt text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">RouteMaster</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Real-time parcel tracking with Leaflet.js maps & animated
+                delivery status
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >JavaScript</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Leaflet.js</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >CSS</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. AuthDash -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-shield-alt text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">AuthDash</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Secure admin dashboard for delivery management • Powered by
+                Appwrite
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >JavaScript</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Appwrite</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >HTML/CSS</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. ProductTrack -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-box text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">ProductTrack</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Product & delivery tracking with API integration & live map
+                visualization
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >JavaScript</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >API</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >Tailwind</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. NutriBlog -->
+          <div class="glass rounded-3xl overflow-hidden card-hover group">
+            <div
+              class="h-56 bg-gradient-to-br from-purple-900/50 to-purple-700/30 flex items-center justify-center"
+            >
+              <i
+                class="fas fa-apple-alt text-8xl text-purple-300/40 group-hover:text-purple-300/80 transition-colors duration-500"
+              ></i>
+            </div>
+            <div class="p-8">
+              <h3 class="text-2xl font-bold mb-3">NutriBlog</h3>
+              <p class="text-[var(--text-muted)] mb-6 text-sm">
+                Clean, responsive nutrition & wellness blog with modern layouts
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >HTML</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >CSS</span
+                >
+                <span
+                  class="text-xs px-3 py-1 bg-purple-950/50 rounded-full border border-purple-500/20"
+                  >JavaScript</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="py-20 px-6 text-center text-[var(--text-muted)] border-t border-purple-900/20"
+    >
+      <p class="mono text-sm">
+        © 2026 Chiamaka Victoria • Built with passion in Benin City
+      </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      // Mobile menu toggle
+      document
+        .getElementById("mobile-menu-btn")
+        .addEventListener("click", () => {
+          document.getElementById("mobile-menu").classList.toggle("open");
+        });
+
+      // Close mobile menu on link click
+      document.querySelectorAll("#mobile-menu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.getElementById("mobile-menu").classList.remove("open");
+        });
+      });
+
+      // Simple scroll reveal
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove("opacity-0", "translate-y-12");
+              entry.target.classList.add("opacity-100", "translate-y-0");
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document.querySelectorAll("section").forEach((section) => {
+        section.classList.add(
+          "opacity-0",
+          "translate-y-12",
+          "transition-all",
+          "duration-800"
+        );
+        observer.observe(section);
+      });
+    </script>
+  </body>
+</html>
